@@ -1,8 +1,5 @@
-.constructor {
-    height: 100%;
+.constructorSection {
     display: flex;
     flex-direction: column;
-    gap: 12px;
-    padding: 24px 70px;
-    background-color: var(--primary-bg);
+    gap: 24px;
 }

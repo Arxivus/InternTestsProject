@@ -6,6 +6,7 @@ import Register from '../src/pages/registration/Register/Register'
 import Login from '../src/pages/registration/Login/Login'
 import TestResult from "./pages/TestResult/TestResult"
 import { AppRoutes } from "./const/const"
+import MyTests from "./pages/MyTests/MyTests"
 
 
 
@@ -19,6 +20,7 @@ const App = () => {
         <Route path={AppRoutes.Register} element={<Register />} />
         <Route path={AppRoutes.TestConstructor} element={<TestConstructor />} />
         <Route path={AppRoutes.TestResult} element={<TestResult />} />
+        <Route path={AppRoutes.MyTests} element={<MyTests />} />
         <Route path='*' element={<NotFound />} />
       </Routes>
     </BrowserRouter>

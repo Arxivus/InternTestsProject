@@ -1,0 +1,38 @@
+.testsSection {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    .title {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .testsStats {
+        width: 100%;
+        display: flex;
+        gap: 16px;
+
+        .statsCard {
+            width: 100%;
+            max-width: 347px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            padding: 20px;
+            border: 1px solid var(--primary-br-c);
+            border-radius: var(--secondary-br-radius);
+
+            span {
+                color: var(--secondary-fc);
+                font-size: var(--fs-regular);
+            }
+
+            p {
+                font-size: 32px;
+                font-weight: 700;
+            }
+        }
+    }
+}

@@ -7,7 +7,7 @@ const Layout = ({ children }) => {
         <div className={'container'}>
             <div className={styles.wrapper}>
                 <Sidebar />
-                <div className={styles.content}>
+                <div className={styles.pageContent}>
                     <div className={styles.user}>
                         <span className={styles.icon}>АК</span>
                         <div className={styles.info}>
@@ -15,7 +15,9 @@ const Layout = ({ children }) => {
                             <span>HR-менеджер</span>
                         </div>
                     </div>
-                    {children}
+                    <div className={styles.mainContent}>
+                        {children}
+                    </div>
                 </div>
             </div>
         </div>

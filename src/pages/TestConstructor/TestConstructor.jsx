@@ -3,19 +3,20 @@ import { AppRoutes } from "../../App"
 import Layout from '../Layout/Layout'
 import styles from './TestConstructor.module.scss'
 import TestParameters from "../../components/TestParameters/TestParameters"
+import ButtonElement from "../../components/ui/ButtonElement/ButtonElement"
 
 const TestConstructor = () => {
 
     return (
         <Layout>
-            <section className={styles.constructor}>
+            <section className={styles.constructorSection}>
                 <h1>Конструктор теста</h1>
                 <TestParameters></TestParameters>
-                <button>
-                    <Link to={AppRoutes.Main}>
-                        <p>На главную</p>
-                    </Link>
-                </button>
+                <Link to={AppRoutes.Main}>
+                    <ButtonElement isColored={true}>
+                        На главную
+                    </ButtonElement>
+                </Link>
             </section>
         </Layout>
     )

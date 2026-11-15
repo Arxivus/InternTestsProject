@@ -4,7 +4,6 @@ const AppRoutes = {
     'Register': '/register',
     'Profile': '/profile',
     'TestConstructor': '/constructor',
-    'Tests': '/tests',
     'TestResult': '/result',
     'MyTests': '/my-tests'
 }
@@ -18,9 +17,9 @@ const userRoles = {
 
 const sidebarOptions = {
     ORGANIZER: [
-        { name: 'Мои тесты', iconUrl: '', appRoute: `${AppRoutes.Tests}` },
+        { name: 'Мои тесты', iconUrl: '', appRoute: `${AppRoutes.MyTests}` },
         { name: 'Конструктор', iconUrl: '', appRoute: `${AppRoutes.TestConstructor}` },
-        { name: 'Результаты', iconUrl: '', appRoute: `${AppRoutes.TestsResults}` },
+        { name: 'Результаты', iconUrl: '', appRoute: `` },
     ],
 
 }
