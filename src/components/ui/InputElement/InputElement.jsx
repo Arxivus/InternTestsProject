@@ -1,10 +1,11 @@
 import { Input } from "@mui/material"
 import styles from './InputElement.module.scss'
+import classNames from 'classnames'
 
-const InputElement = ({ title, type, placeholder, tip }) => {
+const InputElement = ({ className, title, type, placeholder, tip }) => {
 
     return (
-        <div className={styles.inputContainer}>
+        <div className={classNames(styles.inputContainer, className)}>
             <label className={styles.label} htmlFor={'field'}>{title}</label>
             <Input 
                 id='field'
@@ -12,7 +13,7 @@ const InputElement = ({ title, type, placeholder, tip }) => {
                 placeholder={placeholder}
                 disableUnderline
             />
-            <span className={styles.tip}>{tip}</span>
+            {tip && <span className={styles.tip}>{tip}</span>}
         </div>
     )
 }

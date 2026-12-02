@@ -1,0 +1,72 @@
+.filtrationBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: var(--secondary-br-radius);
+    background-color: var(--primary-bg);
+
+    h4 {
+        color: var(--accent-fc);
+        font-size: var(--fs-medium);
+        font-weight: 600;
+    }
+
+    .filters {
+        display: flex;
+        align-items: flex-end;
+        gap: 16px;
+        flex-wrap: wrap;
+
+        .filterParam label {
+            color: #6F6A86;
+            font-weight: 500;
+            font-size: 13px;
+        }
+
+        .filterParam input {
+            border-radius: 8px;
+            color: #7E7896;
+            border: 1px solid #CCCCCC;
+        }
+
+        .filterSelect {
+            width: 100%;
+            padding: 0px;
+            outline: 1px solid var(--primary-br-c);
+            border-radius: var(--primary-br-radius);
+            outline: none;
+
+            div {
+                padding: 8px 32px 8px 10px;
+                font-size: 13px;
+            }
+        }
+
+        .resetBtn {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 11px 16px;
+            border: 1px solid var(--primary-br-c);
+            border-radius: 8px;
+            color: #6F6A86;
+            background-color: #F5F5F5;
+            font-size: var(--fs-regular);
+        }
+    }
+
+    .additionalFilters {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+        .filterBtn {
+            color: #5764BA;
+            background-color: var(--secondary-bg);
+            font-size: var(--fs-regular);
+            outline: none;
+        }
+    }
+}

@@ -8,16 +8,19 @@
 
   --primary-fc: #111111;
   --secondary-fc: #666666;
-  --accent-fc: ;
+  --accent-fc: #322669;
 
   --primary-bg: #FFFFFF;
   --secondary-bg: #F5F5F5;
-  --accent-bg: #B3B3B3;
+  --accent-bg-dark: #322669;
+  --accent-bg: #EBEDF5;
+  --accent-bg-lite: #F6F7FA;
+  
 
   --fs-big: 20px;
   --fs-medium: 16px;
   --fs-regular: 14px;
-  --fs-small: 11px;
+  --fs-small: 12px;
 
   --fs-h1: 32px;
   --fs-h3: 20px;
@@ -27,9 +30,9 @@
   --primary-br-radius: 10px;
   --secondary-br-radius: 16px;
 
-  --sidebar-bg: #F5F5F5;
+  --sidebar-bg: #FFFFFF;
 
-  --btn-bg-primary: #111111;
+  --btn-bg-primary: #322669;
   --btn-bg-secondary: #FFFFFF;
 
 }
@@ -39,18 +42,18 @@
 }
 
 html {
-  height: 100%;
+  min-height: 100%;
 }
 
 #root {
-  height: 100%;
+  min-height: 100%;
 }
 
 body {
-  height: 100%;
+  min-height: 100%;
   margin: 0;
   font-family: Inter, sans-serif;
-  background-color: var(--secondary-bg);
+  background-color: var(--primary-bg);
 }
 
 button, p, a, span {
@@ -67,6 +70,7 @@ h4 {
 
 h1 {
   font-size: var(--fs-h1);
+  color: var(--accent-fc);
 }
 
 h3 {
@@ -84,7 +88,7 @@ button {
 
 .container {
   width: 100%;
-  height: 100%;
+  min-height: 100%;
   max-width: 1440px;
   margin: 0 auto;
 }

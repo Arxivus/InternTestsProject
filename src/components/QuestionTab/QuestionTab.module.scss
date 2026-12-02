@@ -1,0 +1,32 @@
+.tab {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: var(--primary-br-radius);
+
+    .tabInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+
+        .tabTitle {
+            color: var(--accent-fc);
+            font-size: var(--fs-regular);
+            font-weight: 600;
+        }
+
+        .tabType {
+            color: var(--secondary-fc);
+            font-size: var(--fs-small);
+        }
+    }
+
+    .tabPoints {
+        color: var(--secondary-fc);
+        font-size: var(--fs-small);
+    }
+}

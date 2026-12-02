@@ -1,0 +1,39 @@
+.questionsPanel {
+    width: 100%;
+    max-width: 314px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px 14px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: var(--secondary-br-radius);
+    background-color: var(--primary-bg);
+
+    button {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .questionSelect {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        .questionTypeSelect {
+            width: 100%;
+            padding: 0px;
+            outline: 1px solid var(--primary-br-c);
+            border-radius: var(--primary-br-radius);
+            outline: none;
+
+            div {
+                padding:  8px 32px 8px 10px;
+                font-size: 13px;
+            }
+        }
+    }
+
+
+}

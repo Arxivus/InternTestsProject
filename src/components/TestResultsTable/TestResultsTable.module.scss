@@ -1,0 +1,158 @@
+.testTableContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    .operationsBlock {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 32px;
+
+        .backBtn,
+        .exportBtn {
+            display: flex;
+            align-items: center;
+            padding: 14px 16px;
+            gap: 8px;
+            font-size: var(--fs-regular);
+        }
+
+        .exportBlock {
+            width: 175px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+
+            span {
+                color: var(--secondary-fc);
+                font-size: var(--fs-small);
+                text-align: center;
+            }
+        }
+    }
+
+    .testTableWrapper {
+        border: 1px solid var(--primary-br-c);
+        border-radius: var(--secondary-br-radius);
+        overflow: hidden;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        border-spacing: 0;
+        font-size: 13px;
+        color: var(--primary-fc);
+        line-height: 1.15;
+
+        .name {
+            width: 200px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent-fc);
+
+
+            .icon {
+                padding: 8px 6px;
+                border-radius: 100%;
+                color: #FFFFFF;
+                background-color: #111111;
+            }
+
+        }
+
+        .email {
+            color: #6F6A86;
+        }
+
+        .score {
+            color: var(--secondary-fc);
+
+            b {
+                color: var(--accent-fc);
+                font-size: 15px;
+            }
+
+        }
+
+        .status {
+
+            .statusWait,
+            .statusPass,
+            .statusFail {
+                width: max-content;
+                padding: 5px 10px;
+                border-radius: 999px;
+                color: #FFFFFF;
+                font-size: var(--fs-small);
+            }
+
+            .statusPass {
+                background-color: #49B347;
+            }
+
+            .statusFail {
+                background-color: #EC7373;
+            }
+
+            .statusWait {
+                color: #999999;
+                border: 1px solid var(--primary-br-c);
+                background-color: #F5F5F5;
+            }
+        }
+
+        .check div {
+            width: max-content;
+            padding: 5px 10px;
+            border: 1px solid #C5CADE;
+            border-radius: 999px;
+            color: var(--accent-fc);
+            font-size: var(--fs-small);
+            font-weight: 600;
+        }
+
+        .autoCheck {
+            background-color: #E1EAF9;
+        }
+
+        tr {
+            border-top: 1px solid var(--primary-br-c);
+        }
+
+        tr:first-child {
+            border: none;
+        }
+
+        th,
+        td {
+            padding: 14px 20px;
+            text-align: left;
+            background-color: var(--primary-bg);
+        }
+
+        tr th {
+            background-color: #DCE2F4;
+        }
+
+        th {
+            color: #322669;
+            font-weight: 600;
+        }
+
+        .viewWorkBtn {
+            display: flex;
+            gap: 6px;
+            align-items: center;
+            padding: 10px 8px;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+    }
+
+
+}

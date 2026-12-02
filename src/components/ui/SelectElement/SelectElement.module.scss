@@ -1,0 +1,25 @@
+.selectContainer {
+    min-width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    label {
+        font-size: 13px;
+    }
+
+    .selectStyle {
+        padding: 0px;
+        outline: 1px solid var(--primary-br-c);
+        border-radius: 8px;
+        outline: none;
+
+        div {
+            width: 135px;
+            border: none;
+            padding: 9px 32px 9px 9px;
+            font-size: var(--fs-regular);
+            color: #7E7896
+        }
+    }
+}

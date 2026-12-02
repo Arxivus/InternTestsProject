@@ -1,0 +1,61 @@
+.linkGenBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 20px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: var(--secondary-br-radius);
+    background-color: var(--primary-bg);
+
+    .linkOperation {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 28px;
+
+        h4 {
+            font-size: var(--fs-regular);
+            color: var(--accent-fc);
+        }
+
+        .operationBtns {
+            display: flex;
+            gap: 12px;
+
+            button {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                color: var(--accent-fc);
+                font-size: var(--fs-regular);
+            }
+        }
+    }
+
+    .linkBlock {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 16px;
+        border-radius: 12px;
+        font-size: var(--fs-regular);
+        background-color: var(--accent-bg);
+
+        span {
+            padding: 6px 10px;
+            border-radius: var(--secondary-br-radius);
+            color: var(--accent-fc);
+            background-color: var(--primary-bg);
+            font-size: var(--fs-small);
+        }
+    }
+
+    .linkMessage {
+        padding: 12px 16px;
+        border-radius: 12px;
+        color: var(--secondary-fc);
+        background-color: var(--accent-bg);
+        font-size: var(--fs-small);
+    }
+}

@@ -1,5 +1,6 @@
 import styles from './Layout.module.scss'
 import Sidebar from '../../components/Sidebar/Sidebar'
+import ButtonElement from '../../components/ui/ButtonElement/ButtonElement'
 
 const Layout = ({ children }) => {
 
@@ -9,11 +10,19 @@ const Layout = ({ children }) => {
                 <Sidebar />
                 <div className={styles.pageContent}>
                     <div className={styles.user}>
-                        <span className={styles.icon}>АК</span>
-                        <div className={styles.info}>
-                            <h4>Анна Кузнецова</h4>
-                            <span>HR-менеджер</span>
+                        <div className={styles.userInfo}>
+                            <span className={styles.icon}>АК</span>
+                            <div className={styles.info}>
+                                <h4>Анна Кузнецова</h4>
+                                <span>HR-менеджер</span>
+                            </div>
                         </div>
+                        <ButtonElement>
+                            <svg width="15" height="14" viewBox="0 0 15 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9.66667 3.66667L13 7L9.66667 10.3333M13 7H5M5 13H2.33333C1.97971 13 1.64057 12.8595 1.39052 12.6095C1.14048 12.3594 1 12.0203 1 11.6667V2.33333C1 1.97971 1.14048 1.64057 1.39052 1.39052C1.64057 1.14048 1.97971 1 2.33333 1H5" stroke-width="2" stroke-linecap="round" stroke="#111111" />
+                            </svg>
+                            <p>Выйти</p>
+                        </ButtonElement>
                     </div>
                     <div className={styles.mainContent}>
                         {children}
@@ -22,6 +31,6 @@ const Layout = ({ children }) => {
             </div>
         </div>
     )
-} 
+}
 
 export default Layout

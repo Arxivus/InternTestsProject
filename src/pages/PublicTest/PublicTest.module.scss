@@ -1,0 +1,92 @@
+.publicSection {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    h4 {
+        font-size: var(--fs-regular);
+        color: var(--accent-fc);
+    }
+
+    .testInfo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 28px;
+
+        .title {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        span {
+            color: var(--accent-fc);
+            font-size: var(--fs-small);
+        }
+
+        .testParams {
+            display: flex;
+            gap: 28px;
+        }
+    }
+
+    .block {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 20px;
+        border: 1px solid var(--primary-br-c);
+        border-radius: var(--secondary-br-radius);
+        background-color: var(--primary-bg);
+    }
+
+    .publicState {
+        display: flex;
+        gap: 16px;
+
+        .block {
+            max-width: 392px;
+            height: 174px;
+        }
+
+        .publicInfo {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+
+            .infoParam {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                font-size: var(--fs-regular);
+
+                p {
+                    color: var(--accent-fc);
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+
+    .navBlockTitle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        span {
+            font-size: var(--fs-regular);
+            color: var(--secondary-fc);
+        }
+    }
+
+    .navButtons {
+        display: flex;
+        gap: 12px;
+    }
+
+    .navButtons button {
+        font-size: var(--fs-medium);
+    }
+}
