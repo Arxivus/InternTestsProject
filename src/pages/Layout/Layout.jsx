@@ -1,8 +1,9 @@
 import styles from './Layout.module.scss'
 import Sidebar from '../../components/Sidebar/Sidebar'
 import ButtonElement from '../../components/ui/ButtonElement/ButtonElement'
+import classNames from 'classnames'
 
-const Layout = ({ children }) => {
+const Layout = ({ children, contentClass }) => {
 
     return (
         <div className={'container'}>
@@ -24,7 +25,7 @@ const Layout = ({ children }) => {
                             <p>Выйти</p>
                         </ButtonElement>
                     </div>
-                    <div className={styles.mainContent}>
+                    <div className={classNames(styles.mainContent, contentClass)}>
                         {children}
                     </div>
                 </div>

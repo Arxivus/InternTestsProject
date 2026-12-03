@@ -6,7 +6,7 @@ const SelectElement = ({ className, title, options, placeholder, tip, arrowIcon 
 
     return (
         <div className={classNames(styles.selectContainer, className)}>
-            <label className={styles.label} htmlFor={'field'}>{title}</label>
+            { title && <label className={styles.label} htmlFor={'field'}>{title}</label> }
             <Select
                 id='field'
                 value={options?.[0].value}

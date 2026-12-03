@@ -2,11 +2,35 @@
     height: 100%;
     background-color: var(--primary-bg);
 
+    .testResultHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 27px 70px;
+        background-color: var(--accent-bg);
+
+        p {
+            color: var(--accent-fc-lite);
+            font-size: var(--fs-medium);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--secondary-fc);
+            font-size: var(--fs-medium);
+            font-weight: 400;
+        }
+    }
+
     .testResult {
         display: flex;
         flex-direction: column;
         gap: 32px;
         padding-top: 40px;
+
+        h2 {
+            color: var(--accent-fc-lite);
+        }
 
         .resultInfo {
             display: flex;
@@ -23,6 +47,10 @@
                 font-size: var(--fs-medium);
             }
 
+            h1 {
+                color: var(--accent-fc-lite);
+            }
+
             .resultPoints {
                 display: flex;
                 gap: 24px;
@@ -31,17 +59,22 @@
                     width: max-content;
                     padding: 14px 116px;
                     border: 1px solid var(--primary-br-c);
-                    border-radius: 12px;
+                    border-radius: 8px;
                     font-size: 24px;
                     font-weight: 700;
+
+                    p {
+                        color: var(--accent-fc-lite);
+                    }
                 }
             }
 
             .message {
-                padding: 20px;
+                padding: 15px;
                 border: 1px solid var(--primary-br-c);
-                border-radius: var(--secondary-br-radius);
+                border-radius: 8px;
                 font-size: var(--fs-medium);
+                color: var(--accent-fc-lite);
             }
         }
     }

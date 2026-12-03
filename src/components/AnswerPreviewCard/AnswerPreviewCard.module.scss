@@ -1,0 +1,73 @@
+.cardBlock {
+    max-width: 336px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: 12px;
+    background-color: var(--primary-bg);
+
+    .userInfo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .icon {
+            padding: 8px;
+            border-radius: 100%;
+            color: #FFFFFF;
+            background-color: var(--accent-fc);
+            font-size: 11px;
+        }
+
+        h4 {
+            color: var(--accent-fc);
+            font-size: var(--fs-regular);
+        }
+    }
+
+    .aboutTestInfo {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        .testTitle {
+            color: var(--secondary-fc);
+            font-size: var(--fs-small);
+        }
+
+        .question {
+            color: var(--accent-fc);
+            font-size: var(--fs-small);
+        }
+
+    }
+
+    .userAnswer {
+        color: var(--secondary-fc);
+        font-size: 13px;
+        line-height: 1.25;
+    }
+
+    .answerSpecialInfo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .answerDate {
+            color: var(--secondary-fc);
+            font-size: 11px;
+        }
+
+        .answerStatus {
+            color: var(--accent-fc);
+            font-size: 11px;
+        }
+    }
+
+}
+
+.active {
+    background-color: var(--accent-bg);
+}

@@ -1,10 +1,11 @@
 import { TextField } from "@mui/material"
 import styles from './TextareaElement.module.scss'
+import classNames from "classnames"
 
-const TextareaElement = ({ title, placeholder, tip }) => {
+const TextareaElement = ({ title, className, placeholder, tip }) => {
 
     return (
-        <div className={styles.textareaContainer}>
+        <div className={classNames(styles.textareaContainer, className)}>
             <label className={styles.label} htmlFor={'field'}>{title}</label>
             <TextField
                 id='field'

@@ -8,6 +8,7 @@ const AppRoutes = {
     'MyTests': '/my-tests',
     'PublicTest': '/public-test',
     'Results': '/results',
+    'AnswersVerify': '/answers-verify'
 }
 
 const userRoles = {
@@ -22,6 +23,7 @@ const sidebarOptions = {
         { name: 'Мои тесты', iconUrl: '', appRoute: `${AppRoutes.MyTests}` },
         { name: 'Конструктор', iconUrl: '', appRoute: `${AppRoutes.TestConstructor}` },
         { name: 'Результаты', iconUrl: '', appRoute: `${AppRoutes.Results}` },
+        { name: 'Очередь проверки', iconUrl: '', appRoute: `${AppRoutes.AnswersVerify}` },
     ],
 
 }

@@ -1,6 +1,6 @@
 .wrapper {
     display: flex;
-    min-height: 100%;
+    min-height: 100vh;
 
     .pageContent {
         width: 100%;
@@ -54,12 +54,10 @@
             }
         }
     }
+}
 
-    .mainContent {
-        min-height: 100%;
-        padding: 24px 70px;
-        background-color: var(--accent-bg-lite);
-    }
-
-
+.mainContent {
+    min-height: 100%;
+    padding: 24px 70px;
+    background-color: var(--accent-bg-lite);
 }

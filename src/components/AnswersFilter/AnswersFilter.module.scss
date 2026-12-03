@@ -1,0 +1,39 @@
+.filterBlock {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 16px;
+    border: 1px solid var(--primary-br-c);
+    border-radius: var(--secondary-br-radius);
+    background-color: var(--primary-bg);
+
+    .searchInput {
+        width: 100%;
+        max-width: 284px;
+    }
+
+    .testSelector {
+        width: 100%;
+        max-width: 653px;
+    }
+
+    .testSelector div {
+        width: 100%;
+    }
+
+    .testSelector div div {
+        width: 580px;
+    }
+
+    .sortAnswersBtn {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+
+
+        p {
+            color: var(--secondary-fc);
+            font-size: 13px;
+        }
+    }
+}

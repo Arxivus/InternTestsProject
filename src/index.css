@@ -9,6 +9,7 @@
   --primary-fc: #111111;
   --secondary-fc: #666666;
   --accent-fc: #322669;
+  --accent-fc-lite: #5764BA;
 
   --primary-bg: #FFFFFF;
   --secondary-bg: #F5F5F5;
@@ -32,7 +33,7 @@
 
   --sidebar-bg: #FFFFFF;
 
-  --btn-bg-primary: #322669;
+  --btn-bg-primary: #5764BA;
   --btn-bg-secondary: #FFFFFF;
 
 }
@@ -41,16 +42,11 @@
   box-sizing: border-box;
 }
 
-html {
-  min-height: 100%;
-}
-
-#root {
-  min-height: 100%;
+html, #root, body {
+  min-height: 100vh;
 }
 
 body {
-  min-height: 100%;
   margin: 0;
   font-family: Inter, sans-serif;
   background-color: var(--primary-bg);
@@ -60,11 +56,19 @@ button, p, a, span {
   font-family: Inter, sans-serif;
 }
 
+button {
+  padding: 0;
+  border: none;
+  outline: none;
+  background-color: inherit;
+}
+
 p,
 h1,
 h2,
 h3,
-h4 {
+h4,
+h5 {
   margin: 0;
 }
 
@@ -88,7 +92,7 @@ button {
 
 .container {
   width: 100%;
-  min-height: 100%;
+  min-height: 100vh;
   max-width: 1440px;
   margin: 0 auto;
 }

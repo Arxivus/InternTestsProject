@@ -6,7 +6,7 @@ const InputElement = ({ className, title, type, placeholder, tip }) => {
 
     return (
         <div className={classNames(styles.inputContainer, className)}>
-            <label className={styles.label} htmlFor={'field'}>{title}</label>
+            {title && <label className={styles.label} htmlFor={'field'}>{title}</label>}
             <Input 
                 id='field'
                 type={type}

@@ -9,6 +9,7 @@ import { AppRoutes } from "./const/const"
 import MyTests from "./pages/MyTests/MyTests"
 import PublicTest from "./pages/PublicTest/PublicTest"
 import Results from "./pages/Results/Results"
+import AnswersVerify from "./pages/AnswersVerify/AnswersVerify"
 
 
 
@@ -25,6 +26,7 @@ const App = () => {
         <Route path={AppRoutes.MyTests} element={<MyTests />} />
         <Route path={AppRoutes.PublicTest} element={<PublicTest />} />
         <Route path={AppRoutes.Results} element={<Results />} />
+        <Route path={AppRoutes.AnswersVerify} element={<AnswersVerify />} />
         <Route path='*' element={<NotFound />} />
       </Routes>
     </BrowserRouter>

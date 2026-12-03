@@ -7,6 +7,10 @@ const TestResult = ({ test, isPassed }) => {
 
     return (
         <div className={styles.background}>
+            <div className={styles.testResultHeader}>
+                <p>Тестирование</p>
+                <Link>Выйти</Link>
+            </div>
             <div className={'container'}>
                 <section className={styles.testResult}>
                     <div className={styles.title}>

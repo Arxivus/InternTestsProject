@@ -1,0 +1,56 @@
+.lowPadding {
+    padding: 32px 40px;
+}
+
+.queueSection {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    .title {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+
+        h1 {
+            font-size: 28px;
+        }
+
+        span {
+            color: var(--secondary-fc);
+            font-size: var(--fs-regular);
+        }
+    }
+
+    .answersSection {
+
+        display: flex;
+        gap: 24px;
+
+        .answersList {
+            max-width: max-content;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+
+            .listTitle {
+                max-width: 336px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                h4 {
+                    color: var(--accent-fc);
+                    font-size: var(--fs-medium);
+                }
+
+                span {
+                    color: var(--secondary-fc);
+                    font-size: var(--fs-small);
+                }
+            }
+        }
+    }
+
+
+}
